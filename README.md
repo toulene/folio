@@ -38,3 +38,7 @@ Everything you write is in the `data` folder: one file per page, plus history, u
 | `npm test` | Run the tests |
 
 See [GUIDE.md](GUIDE.md) for how to use every feature.
+
+## License
+
+[MIT](LICENSE)

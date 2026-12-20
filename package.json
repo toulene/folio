@@ -19,5 +19,6 @@
     "@electron/packager": "^20.3.1",
     "electron": "^45.8.2"
   },
-  "main": "desktop/main.mjs"
+  "main": "desktop/main.mjs",
+  "license": "MIT"
 }
